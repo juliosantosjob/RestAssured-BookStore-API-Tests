@@ -1,0 +1,9 @@
+Status Code: 201
+Headers: Server=nginx/1.17.10 (Ubuntu)
+Date=Thu, 10 Dec 2026 02:23:41 GMT
+Content-Type=application/json; charset=utf-8
+Content-Length=84
+Connection=keep-alive
+X-Powered-By=Express
+ETag=W/"54-7FUfRlpOdOJpRF7AJymbrLnHBHE"
+Body: {"userID":"ebe7fed9-9146-498f-99fa-aecc518fb3e7","username":"users43657","books":[]}
