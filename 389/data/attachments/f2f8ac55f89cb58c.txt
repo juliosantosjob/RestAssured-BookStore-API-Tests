@@ -1,0 +1,9 @@
+Status Code: 200
+Headers: Server=nginx/1.17.10 (Ubuntu)
+Date=Thu, 24 Dec 2026 18:18:40 GMT
+Content-Type=application/json; charset=utf-8
+Content-Length=288
+Connection=keep-alive
+X-Powered-By=Express
+ETag=W/"120-AGw3nOHJky0/OZk+KL0hGx4dcgs"
+Body: {"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6IlRpbGxtYW5fTW9zY2lza2k0MyIsInBhc3N3b3JkIjoiTXVkYXJAMTIzIiwiaWF0IjoxNzk4MTM2MzE5fQ.wiUR_Qxs30tJkBhYKH048wDvaRUfS3d25wjnYinU0Qw","expires":"2026-12-31T18:18:39.434Z","status":"Success","result":"User authorized successfully."}
